@@ -137,46 +137,7 @@ Chip-specific notes: [ESP32-C2](docs/esp32c2.md), [ESP32-H2](docs/esp32h2.md).
 - `main/diagnostics/`: optional register probes, not part of release builds.
 - `platform/esp32s2/`: patched copy of the ESP-IDF USB CDC console for the S2.
 
-## Contributors
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Jeija">
-        <img src="https://github.com/Jeija.png?size=160" width="80" height="80" alt="Florian Euchner"><br>
-        <b>Florian Euchner</b>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/zodoczi">
-        <img src="https://github.com/zodoczi.png?size=160" width="80" height="80" alt="Zoltan Doczi"><br>
-        <b>Zoltan Doczi</b>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/14sea">
-        <img src="https://github.com/14sea.png?size=160" width="80" height="80" alt="14sea"><br>
-        <b>14sea</b>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/LakerNetman">
-        <img src="https://github.com/LakerNetman.png?size=160" width="80" height="80" alt="LakerNetman"><br>
-        <b>LakerNetman</b>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/iamzoumao">
-        <img src="https://github.com/iamzoumao.png?size=160" width="80" height="80" alt="Zou Mao"><br>
-        <b>Zou Mao</b>
-      </a>
-    </td>
-  </tr>
-</table>
-
-Thanks to [h0m3us3r](https://github.com/h0m3us3r) for
-[eSpDR](https://github.com/h0m3us3r/eSpDR), whose 5/6 LO investigation informed
-our lower-frequency tuning.
 
 ## License
 
